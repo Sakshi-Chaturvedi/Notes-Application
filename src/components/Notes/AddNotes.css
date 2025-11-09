@@ -1,0 +1,119 @@
+.AddNotesPage {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  overflow: hidden;
+  position: relative;
+  background-color: var(--background);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.headings {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.headings h1 {
+  font-size: 2.2rem;
+  letter-spacing: -0.1rem;
+  opacity: 0.8;
+}
+
+.headings p {
+  opacity: 0.5;
+}
+
+.formPage {
+  height: 90%;
+  width: 70%;
+  box-shadow: var(--shadow-lg);
+  border-radius: 0.8rem;
+  -webkit-border-radius: 0.8rem;
+  -moz-border-radius: 0.8rem;
+  -ms-border-radius: 0.8rem;
+  -o-border-radius: 0.8rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 2rem 4rem;
+  gap: 1.5rem;
+}
+
+.addNoteForm {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.p1 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.p1 span {
+  font-size: 1rem;
+  letter-spacing: -0.02rem;
+}
+
+.inputFiled {
+  font-size: 1rem;
+  border: none;
+  outline-color: cadetblue;
+  /*box-shadow: var(--shadow-lg);
+  */background-color: #e4edf5;
+  padding: 1rem;
+  border-radius: 0.6rem;
+  -webkit-border-radius: 0.6rem;
+  -moz-border-radius: 0.6rem;
+  -ms-border-radius: 0.6rem;
+  -o-border-radius: 0.6rem;
+}
+
+.p2{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.savebtn{
+    background-color: var(--accent);
+    color: var(--text);
+    opacity: 0.8;
+    padding: 0.7rem 1.5rem;
+    border-radius: 0.8rem;
+    font-weight: 500;
+    -webkit-border-radius: 0.8rem;
+    -moz-border-radius: 0.8rem;
+    -ms-border-radius: 0.8rem;
+    -o-border-radius: 0.8rem;
+    cursor: pointer;
+}
+
+.cancelbtn{
+    color: black;
+    padding: 0.7rem 1.5rem;
+    border-radius: 0.8rem;
+    font-weight: 500;
+    background-color: #e4edf5;
+    cursor: pointer;
+}
+
+.themeIcon{
+    position: absolute;
+    top: 5%;
+    color: var(--text);
+    box-shadow: var(--shadow-lg);
+    border-radius: 50%;
+    right: 5%;
+    padding: 1rem;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}

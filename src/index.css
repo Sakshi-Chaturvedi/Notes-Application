@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* Default variables (dark theme) */
+:root {
+  --text: #f4f5f6;
+  --background: #07090d;
+  --primary: #33425b;
+  --secondary: #87dfd6;
+  --accent: #38817a;
+  --shadow-lg: rgba(0, 255, 255, 0.03) 0px 0px 0px 1px,
+     rgba(0, 0, 0, 0.25) 0px 1px 1px -0.5px,
+     rgba(0, 255, 255, 0.04) 0px 3px 3px -1.5px,
+     rgba(0, 0, 0, 0.3) 0px 6px 6px -3px,
+    rgba(0, 255, 255, 0.03) 0px 12px 12px -6px,
+     rgba(0, 0, 0, 0.35) 0px 24px 24px -12px;
+}
+
+/* Light theme variables */
+.light-theme {
+  --text: #07090d;
+  --background: #f4f5f6;
+  --primary: #87dfd6;
+  --secondary: #33425b;
+  --accent: #38817a;
+  --shadow-lg: rgba(20, 60, 120, 0.05) 0px 0px 0px 1px,
+    rgba(42, 51, 69, 0.06) 0px 1px 1px -0.5px,
+    rgba(42, 51, 70, 0.05) 0px 3px 3px -1.5px,
+    rgba(42, 51, 70, 0.05) 0px 6px 6px -3px,
+    rgba(20, 60, 120, 0.04) 0px 12px 12px -6px,
+    rgba(20, 60, 120, 0.03) 0px 24px 24px -12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Example usage */
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: sans-serif;
+  position: relative;
+}
+
+button {
+  background-color: transparent;
+  color: var(--text);
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+/* button:hover {
+  background-color: var(--accent);
+} */
+
+.main {
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--background);
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  color: var(--text);
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  /* gap: 2rem; */
+}
